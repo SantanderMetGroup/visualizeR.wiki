@@ -8,5 +8,5 @@ This wiki provides a description of several visualization tools with different l
 2. Climatologies
 3. Time series
 4. Seasonal predictions and verification
- 1. Verification 
+ 1. [Verification plots](https://github.com/SantanderMetGroup/visualizeR/wiki/Verification plots)
  2. Predictions with masked validation
