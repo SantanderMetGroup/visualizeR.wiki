@@ -2,7 +2,7 @@
 
 Climate observations and seasonal forecasting databases stored at the [**ECOMS User Data Gateway**](http://meteo.unican.es/ecoms-udg) can be remotely accessed and loaded. Take a look at the [**loadeR.ECOMS**](https://meteo.unican.es/trac/wiki/udg/ecoms/RPackage) wiki for more details about this data access.
   
-Here, we illustrate an example for the [CFS](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2) data. Results are presented for the Iberian Peninsula. 
+Here, we illustrate an example for the [CFS](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2) data. The example is focused on winter surface temperature over the Iberian Peninsula. 
 
 ```r
 var <- "tas"
