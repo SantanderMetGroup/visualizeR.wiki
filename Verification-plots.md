@@ -17,10 +17,10 @@ latlim <- c(35,45)
 We load hindcasts from the CFS and the reference observations from [WFDEI](http://www.eu-watch.org/data_availability). The loading for the hindcast take a while, but for the observations de process is faster. 
 
 ```r
-prd <- loadECOMS(dataset = "CFSv2_seasonal", var=var,
-                 lonLim=lonlim, latLim=latlim, season=season, years=year.ini:year.end,
+prd <- loadECOMS(dataset = "CFSv2_seasonal", var=var, lonLim=lonlim, 
+                 latLim=latlim, season=season, years=year.ini:year.end,
                  leadMonth=lead.month, members=members, time="DD", aggr.d="mean")
-obs <- loadECOMS(dataset = "WFDEI", var=var,
-                 lonLim=lonlim, latLim=latlim, season=season, years=year.ini:year.end)
+obs <- loadECOMS(dataset = "WFDEI", var=var, lonLim=lonlim, latLim=latlim, 
+                 season=season, years=year.ini:year.end)
 ```
 
