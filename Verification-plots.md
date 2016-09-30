@@ -14,7 +14,7 @@ members <- 1:15
 lonlim <- c(-10,5)
 latlim <- c(35,45)
 ```
-We load the hindcast from the CFS and observations from WFDEI. The loading for the hindcast take a while, but for the observations de process is faster. 
+We load hindcasts from the CFS and the reference observations from [WFDEI](http://www.eu-watch.org/data_availability). The loading for the hindcast take a while, but for the observations de process is faster. 
 
 ```r
 prd <- loadECOMS(dataset = "CFSv2_seasonal", var=var,
