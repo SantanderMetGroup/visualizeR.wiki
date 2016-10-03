@@ -29,11 +29,10 @@ Tercile plots are intended to show the performance of a forecast system along a 
 
 ```r
 tercilePlot(prd, obs)
-Warning messages:
-1: In spatialMean(mm.obj) :
-  The results presented are the spatial mean of the input field
-2: In spatialMean(obs) :
-  The results presented are the spatial mean of the input field
+## Warning in spatialMean(mm.obj): The results presented are
+## the spatial mean of the input field
+## Warning in spatialMean(obs): The results presented are the
+## spatial mean of the input field
 ```
 ![](http://meteo.unican.es/work/visulizer/wiki/figs/tercileplot.png)
 
