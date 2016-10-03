@@ -37,7 +37,7 @@ tercilePlot(prd, obs)
 ![](http://meteo.unican.es/work/visulizer/wiki/figs/tercileplot.png)
 
 For rectangular spatial domains (i.e., for fields), the spatial average is first computed (with a warning) to obtain a
-unique series for the whole domain. This function also admits other optional arguments such as the elimination of the trend (detrend=TRUE/FALSE) or other sets of colorbars. 
+unique series for the whole domain. This function also admits other optional arguments such as the selection of other sets of colorbar or the elimination of the trend (detrend=TRUE/FALSE). This one is also available for the other plots. 
 
 This plot can be used to allow users to “get a sense” of what a particular ROCCS value means in terms of past performance of the probabilistic forecasts.
 
@@ -56,7 +56,13 @@ tercileBarplot(prd, obs, year.target)
 ```
 ![](http://meteo.unican.es/work/visulizer/wiki/figs/tercileBarplot.png)
 
-
+Depending on the area, the positive score threshold to be remarked can be different. It is possible to indicate
+a positive score threshold to highlight in a different colour those values of the score above a particular value.
+0.5 is the default.
+```r
+year.target <- 2008
+tercileBarplot(prd, obs, year.target, score.threshold=0.4)
+```
 
 ### Box plots on climatology fan chart
 
