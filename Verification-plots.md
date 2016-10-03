@@ -68,20 +68,20 @@ tercileBarplot(prd, obs, year.target, score.threshold=0.4)
 This plot shows the forecast spread for discrete time periods. The background represents the climatology for the hindcast period. The shaded areas show the central tercile (dark shade) and the maximum and minimum (light shade). To avoid overinterpretation of daily peaks, the daily data has been smoothed by means of a (centered) moving average of 31 days. Therefore, at the location of the boxplots, the background shows the monthly mean forecast (the terciles and extremes being computed over members and years). The boxplots show the spread of the monthly mean forecast (for the different members) for a selected target year.
 The spreadPlot function is designed to plot three types of visualisations:
 
-1. traditional boxplot. In this plot, the boxes represent the interquartile range (middle 50% of the ensemble members) for the each month of the target year, and the whiskers represent the extent of the forecast spread (except the outliers). 
+1. Traditional boxplot. In this plot, the boxes represent the interquartile range (middle 50% of the ensemble members) for the each month of the target year, and the whiskers represent the extent of the forecast spread (except the outliers). 
 
-```r
-spreadPlot(prd, year.target)
-```
-![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotbox.png)
+    ```r
+    spreadPlot(prd, year.target)
+    ```
+    ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotbox.png)
 
-We could also add to the boxplot the values of the ensemble members using crosses or any other symbol
-(pch option). Single symbol represents the mean for each ensemble member for each time period. They are
-colour coded to indicate whether they fall into the upper, middle or lower tercile.
-```r
-spreadPlot(prd, year.target, add.points=T, pch=21)
-```
-![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotboxdots.png)
+    We could also add to the boxplot the values of the ensemble members using crosses or any other symbol
+    (pch option). Single symbol represents the mean for each ensemble member for each time period. They are
+    colour coded to indicate whether they fall into the upper, middle or lower tercile.
+    ```r
+    spreadPlot(prd, year.target, add.points=T, pch=21)
+    ```
+    ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotboxdots.png)
 
 2. Violin plot: The boxplots can be replaced by violin plots. This option reflects the overall shape of the distribution unveiling multimodalities in the data.
 ```r
@@ -94,6 +94,8 @@ spreadPlot(prd, year.target, violin=T, add.points=T, pch=21)
 spreadPlot(prd, year.target, boxplot=F, violin=F, add.points=T)
 ```
 ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotdots.png)
+
+
 
 
 ### Bubble plot
