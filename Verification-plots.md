@@ -35,7 +35,8 @@ Warning messages:
 2: In spatialMean(obs) :
   The results presented are the spatial mean of the input field
 ```
-![](http://meteo.unican.es/work/visualizer/wiki/figs/tercileplot.png)
+
+
 For rectangular spatial domains (i.e., for fields), the spatial average is first computed (with a warning) to obtain a
 unique series for the whole domain. This function also admits other optional arguments such as the elimination of the trend (detrend=TRUE/FALSE) or other sets of colorbars. 
 
