@@ -1,4 +1,4 @@
-For the latest stable release, the recommended installation procedure is to use the `install_github` command from the devtools R package. It depends on the [**transformeR**](https://github.com/SantanderMetGroup/transformeR/wiki) capabilities for climata data manipulation.
+For the latest stable release, the recommended installation procedure is to use the `install_github` command from the devtools R package. visualizeR depends on the [**transformeR**](https://github.com/SantanderMetGroup/transformeR/wiki) capabilities for climata data manipulation.
 ```r
 ￼devtools::install_github(c("SantanderMetGroup/transformeR", 
                              "SantanderMetGroup/visualizeR"))
