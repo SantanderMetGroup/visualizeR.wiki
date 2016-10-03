@@ -95,7 +95,48 @@ The spreadPlot function is designed to plot three types of visualisations:
     ```
     ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotdots.png)
 
-
-
-
 ### Bubble plot
+The bubble plot is a map that represents the most likely tercile in colours, the probability of that tercile
+with the size of the bubble (optional) and the skill of the forecast system for that tercile as transparency
+of the bubble (optional). Currently, the skill score used is the ROCSS. Only positive scores are shown (the
+negative ones –the system is worse than the climatology– are not plotted). This is based on visualisations developed by Slingsby et al. (2009).
+
+```r
+# First interpolate the observations to model grid
+obs <- interpGrid(obs, new.coordinates = getGrid(prd), method = "nearest")
+## Warning in interpGrid(obs, new.coordinates = getGrid(prd),
+## method = "nearest"): The new longitudes are outside the data extent
+## [2016-09-27 12:34:54] Calculating nearest neighbors...
+## [2016-09-27 12:34:54] Performing nearest interpolation... may take a while
+## [2016-09-27 12:34:54] Done
+```
+The bubble plot can be invoked with different levels of complexity:
+1. The simpliest version only shows the most likely tercile in colours. 
+    ```r
+    bubblePlot(prd, obs, year.target, size.as.probability=F, score=F)
+    ```
+    ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubble.png)
+
+2. The probability of the most likely tercile is added as the size of the bubble. 
+    ```r
+    bubblePlot(prd, obs, year.target, size.as.probability=T, score=F)
+    ```
+    ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblesize.png)
+
+3. The skill of the forecast system for that tercile is added as transparency. 
+    ```r
+    bubblePlot(prd, obs, year.target, size.as.probability=T, score=T)
+    ```
+    ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblesizescore.png)
+4. Pie charts in stead of bubbles can be drawn indicating the predicted likelihood of each tercile.
+    ```r
+    bubblePlot(prd, obs, year.target, pie=T, score=F)
+    ```
+    ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblepie.png)
+
+    We can add the skill of the forecast system for each tercile as transparency. 
+    ```r
+    bubblePlot(prd, obs, year.target, pie=T, score=T)
+    ```
+    ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblepiescore.png)
+
