@@ -44,8 +44,7 @@ This plot can be used to allow users to “get a sense” of what a particular R
 
 ### Tercile bar plot
 This simple bar graph depicts the predicted likelihood of upper, middle and lower terciles for a selected target year relative to climatology (represented by a grey line). The ROCSS is represented numerically for each tercile and it is colour coded to indicate whether there is No Skill (Red), Some Skill (Grey), or Good Skill (Blue); so as provide a salient warning to users where scores are negative. This plot is based on the currently used by MeteoSwiss in their
-online seasonal temperature and precipitation forecasts (http://www.meteoswiss.admin.ch/home/climate/
-future/seasonal-outlook.html).
+online seasonal temperature and precipitation [**forecasts**](http://www.meteoswiss.admin.ch/home/climate/future/seasonal-outlook.html).
 
 ```r
 year.target <- 2008
