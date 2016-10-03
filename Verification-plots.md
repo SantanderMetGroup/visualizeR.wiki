@@ -74,6 +74,7 @@ The spreadPlot function is designed to plot three types of visualisations:
 spreadPlot(prd, year.target)
 ```
 ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotbox.png)
+
 We could also add to the boxplot the values of the ensemble members using crosses or any other symbol
 (pch option). Single symbol represents the mean for each ensemble member for each time period. They are
 colour coded to indicate whether they fall into the upper, middle or lower tercile.
@@ -81,12 +82,14 @@ colour coded to indicate whether they fall into the upper, middle or lower terci
 spreadPlot(prd, year.target, add.points=T, pch=21)
 ```
 ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotboxdots.png)
+
 2. Violin plot: The boxplots can be replaced by violin plots. This option reflects the overall shape of the distribution unveiling multimodalities in the data.
 ```r
 spreadPlot(prd, year.target, violin=T, add.points=T, pch=21)
 ```
 ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotviolin.png)
-3. Dot plot: In this case, single dots represent the mean for each ensemble member for each time period. 
+
+3. Dot plot: In this case, each symbol represents the monthly mean for each ensemble member. 
 ```r
 spreadPlot(prd, year.target, boxplot=F, violin=F, add.points=T)
 ```
