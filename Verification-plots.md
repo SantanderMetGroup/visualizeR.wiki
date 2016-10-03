@@ -68,7 +68,7 @@ tercileBarplot(prd, obs, year.target, score.threshold=0.4)
 This plot shows the forecast spread for discrete time periods. The background represents the climatology for the hindcast period. The shaded areas show the central tercile (dark shade) and the maximum and minimum (light shade). To avoid overinterpretation of daily peaks, the daily data has been smoothed by means of a (centered) moving average of 31 days. Therefore, at the location of the boxplots, the background shows the monthly mean forecast (the terciles and extremes being computed over members and years). The boxplots show the spread of the monthly mean forecast (for the different members) for a selected target year.
 The spreadPlot function is designed to plot three types of visualisations:
 
-1. The traditional boxplot. In this plot, the boxes represent the interquartile range (middle 50% of the ensemble members) for the each month of the target year, and the whiskers represent the extent of the forecast spread (except the outliers). 
+1. traditional boxplot. In this plot, the boxes represent the interquartile range (middle 50% of the ensemble members) for the each month of the target year, and the whiskers represent the extent of the forecast spread (except the outliers). 
 
 ```r
 spreadPlot(prd, year.target)
