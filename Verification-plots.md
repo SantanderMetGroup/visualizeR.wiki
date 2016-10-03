@@ -84,16 +84,16 @@ The spreadPlot function is designed to plot three types of visualisations:
     ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotboxdots.png)
 
 2. Violin plot: The boxplots can be replaced by violin plots. This option reflects the overall shape of the distribution unveiling multimodalities in the data.
-```r
-spreadPlot(prd, year.target, violin=T, add.points=T, pch=21)
-```
-![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotviolin.png)
+    ```r
+    spreadPlot(prd, year.target, violin=T, add.points=T, pch=21)
+    ```
+    ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotviolin.png)
 
 3. Dot plot: In this case, each symbol represents the monthly mean for each ensemble member. 
-```r
-spreadPlot(prd, year.target, boxplot=F, violin=F, add.points=T)
-```
-![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotdots.png)
+    ```r
+    spreadPlot(prd, year.target, boxplot=F, violin=F, add.points=T)
+    ```
+    ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotdots.png)
 
 
 
