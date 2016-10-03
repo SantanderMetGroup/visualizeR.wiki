@@ -25,7 +25,7 @@ obs <- loadECOMS(dataset = "WFDEI", var=var, lonLim=lonlim, latLim=latlim,
 ```
 
 ### Tercile plot
-Tercile plots are intended to show the performance of a forecast system along a time period and it is based on the figure developed by Diez et al. (2010). This plot depicts the predicted probability of upper, middle and lower terciles. The shading of each square represents probability (darker shade=greater probability) and the dots show the corresponding observed tercile for each of the years. Skill is represented by the ROCSS for each tercile (values are shown on the right side). The next version of this function will also include an additional column with the forecast for the next season (without the dot representing the observed outcome).
+Tercile plots are intended to show the performance of a forecast system along a time period and it is based on the figure developed by Diez et al. (2010). This plot depicts the predicted probability of upper, middle and lower terciles. The shading of each square represents probability (darker shade=greater probability) and the dots show the corresponding observed tercile for each of the years. Skill is represented by the ROC skill score (ROCSS) for each tercile (values are shown on the right side). ROCSS is commonly used to evaluate the performance of probabilistic systems (Joliffe and Stephenson 2003). The next version of this function will also include an additional column with the forecast for the next season (without the dot representing the observed outcome).
 
 ```r
 tercilePlot(prd, obs)
@@ -141,3 +141,9 @@ The bubble plot can be invoked with different levels of complexity:
     ```
     ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblepiescore.png)
 
+### Bibliography
+1. Diez, E., Orfila, B., Frias, M.D., Fernandez, J., Cofino, A.S., Gutierrez, J.M., 2011. Downscaling ECMWF seasonal precipitation forecasts in Europe using the RCA model. Tellus A 63, 757-762. doi:10.1111/j.1600-0870.2011.00523.x
+2. Jolliffe, I. T. and Stephenson, D. B. 2003. Forecast Verification: A Practitioner's Guide in Atmospheric 
+Science, Wiley, NY.
+3. Slingsby A., Lowe R., Dykes J., Stephenson D. B., Wood J., Jupp T. E. 2009. A pilot study for the collaborative  development of new ways of visualising seasonal climate forecasts. Proc. 17th Annu. Conf. of GIS Research UK, 
+Durham, UK, 1-3 April 2009.
