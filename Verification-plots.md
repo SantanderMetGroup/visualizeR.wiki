@@ -111,6 +111,7 @@ obs <- interpGrid(obs, new.coordinates = getGrid(prd), method = "nearest")
 ## [2016-09-27 12:34:54] Done
 ```
 The bubble plot can be invoked with different levels of complexity:
+
 1. The simpliest version only shows the most likely tercile in colours. 
     ```r
     bubblePlot(prd, obs, year.target, size.as.probability=F, score=F)
