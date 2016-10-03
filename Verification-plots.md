@@ -91,7 +91,7 @@ The spreadPlot function is designed to plot three types of visualisations:
 
 3. Dot plot: In this case, each symbol represents the monthly mean for each ensemble member. 
     ```r
-    spreadPlot(prd, year.target, boxplot=F, violin=F, add.points=T)
+    spreadPlot(prd, year.target, boxplot=F, add.points=T)
     ```
     ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotdots.png)
 
