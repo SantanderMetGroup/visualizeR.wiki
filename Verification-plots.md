@@ -135,7 +135,7 @@ The bubble plot can be invoked with different levels of complexity:
     ```
     ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblepie.png)
 
-    We can add the skill of the forecast system for each tercile as transparency. 
+    We can add to the pie the skill of the forecast system for each tercile as transparency. 
     ```r
     bubblePlot(prd, obs, year.target, pie=T, score=T)
     ```
