@@ -142,7 +142,7 @@ The bubble plot can be invoked with different levels of complexity:
     ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblepiescore.png)
 
 ### Bibliography
-1. Diez, E., Orfila, B., Frias, M.D., Fernandez, J., Cofino, A.S., Gutierrez, J.M., 2011. Downscaling ECMWF seasonal precipitation forecasts in Europe using the RCA model. Tellus A 63, 757-762. doi:10.1111/j.1600-0870.2011.00523.x
+1. Díez, E., Orfila, B., Frías, M.D., Fernández, J., Cofiño, A.S., Gutiérrez, J.M., 2011. Downscaling ECMWF seasonal precipitation forecasts in Europe using the RCA model. Tellus A 63, 757-762. doi:10.1111/j.1600-0870.2011.00523.x
 2. Jolliffe, I. T. and Stephenson, D. B. 2003. Forecast Verification: A Practitioner's Guide in Atmospheric 
 Science, Wiley, NY.
 3. Slingsby A., Lowe R., Dykes J., Stephenson D. B., Wood J., Jupp T. E. 2009. A pilot study for the collaborative  development of new ways of visualising seasonal climate forecasts. Proc. 17th Annu. Conf. of GIS Research UK, 
