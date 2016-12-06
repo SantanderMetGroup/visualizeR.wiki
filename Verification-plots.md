@@ -141,36 +141,6 @@ The bubble plot can be invoked with different levels of complexity:
     ```
     ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblepiescore.png)
 
-### Reliability diagram/map
-
-```r
-data(tas.ncep)
-data(tas.cfs)
-```
-```r
-# First interpolate and subset the observations
-prd <- interpGrid(tas.cfs, new.coordinates = getGrid(tas.ncep), method = "nearest")
-obs <- subsetGrid(tas.ncep, years = unique(getYearsAsINDEX(prd)))
-
-```
-```r
-rel <- reliabilityCategories(obs = obs, prd = prd, nbins = 3, nboot = 100)
-```
-
-![](http://meteo.unican.es/work/visulizer/relplot.png)
-
-```r
-data(AR5regions)
-plot(AR5regions)
-```
-![height="48" width="48" ](http://meteo.unican.es/work/visulizer/regAR5.png)
-
-```r
-rel.regions <- reliabilityCategories(obs = obs, prd = prd, nbins = 3, nboot = 100, regions = AR5regions)
-
-```
-
-![](http://meteo.unican.es/work/visulizer/relmap.png)
 
 
 ### Bibliography
