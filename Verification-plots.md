@@ -140,7 +140,7 @@ The bubble plot can be invoked with different levels of complexity:
     bubblePlot(prd, obs, year.target, pie=T, score=T)
     ```
     ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblepiescore.png)
-.comment { 
+
 ### Reliability diagram/map
 
 ```r
@@ -171,7 +171,7 @@ rel.regions <- reliabilityCategories(obs = obs, prd = prd, nbins = 3, nboot = 10
 ```
 
 ![](http://meteo.unican.es/work/visulizer/relmap.png)
-}
+
 
 ### Bibliography
 1. Díez, E., Orfila, B., Frías, M.D., Fernández, J., Cofiño, A.S., Gutiérrez, J.M., 2011. Downscaling ECMWF seasonal precipitation forecasts in Europe using the RCA model. Tellus A 63, 757-762. doi:10.1111/j.1600-0870.2011.00523.x
