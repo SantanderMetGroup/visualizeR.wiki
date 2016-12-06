@@ -154,7 +154,7 @@ obs <- subsetGrid(tas.ncep, years = unique(getYearsAsINDEX(prd)))
 
 ```
 ```r
-rel <- reliabilityCategories(obs = obs, prd = prd, nboot = 100)
+rel <- reliabilityCategories(obs = obs, prd = prd, nbins = 3, nboot = 100)
 ```
 
 ![](http://meteo.unican.es/work/visulizer/relplot.png)
@@ -166,7 +166,7 @@ plot(AR5regions)
 ![height="48" width="48" ](http://meteo.unican.es/work/visulizer/regAR5.png)
 
 ```r
-rel.regions <- reliabilityCategories(obs = obs, prd = prd, nboot = 100, regions = AR5regions)
+rel.regions <- reliabilityCategories(obs = obs, prd = prd, nbins = 3, nboot = 100, regions = AR5regions)
 
 ```
 
