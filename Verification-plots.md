@@ -163,7 +163,7 @@ rel <- reliabilityCategories(obs = obs, prd = prd, nboot = 100)
 data(AR5regions)
 plot(AR5regions)
 ```
-![](http://meteo.unican.es/work/visulizer/regions.png)
+![](http://meteo.unican.es/work/visulizer/polygons.png)
 
 ```r
 rel.regions <- reliabilityCategories(obs = obs, prd = prd, nboot = 100, regions = AR5regions)
