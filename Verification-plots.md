@@ -141,6 +141,38 @@ The bubble plot can be invoked with different levels of complexity:
     ```
     ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblepiescore.png)
 
+### Reliability diagram/map
+
+```r
+data(tas.ncep)
+data(tas.cfs)
+```
+```r
+# First interpolate and subset the observations
+prd <- interpGrid(tas.cfs, new.coordinates = getGrid(tas.ncep), method = "nearest")
+obs <- subsetGrid(tas.ncep, years = unique(getYearsAsINDEX(prd)))
+
+```
+```r
+rel <- reliabilityCategories(obs = obs, prd = prd, nboot = 100)
+```
+
+![](http://meteo.unican.es/work/visulizer/relplot.png)
+
+```r
+data(AR5regions)
+plot(AR5regions
+```
+![](http://meteo.unican.es/work/visulizer/wiki/figs/regions.png)
+
+```r
+aa <- reliabilityCategories(obs = obs, prd = prd, nboot = 100, regions = AR5regions)
+
+```
+
+![](http://meteo.unican.es/work/visulizer/relmap.png)
+
+
 ### Bibliography
 1. Díez, E., Orfila, B., Frías, M.D., Fernández, J., Cofiño, A.S., Gutiérrez, J.M., 2011. Downscaling ECMWF seasonal precipitation forecasts in Europe using the RCA model. Tellus A 63, 757-762. doi:10.1111/j.1600-0870.2011.00523.x
 2. Jolliffe, I. T. and Stephenson, D. B. 2003. Forecast Verification: A Practitioner's Guide in Atmospheric 
