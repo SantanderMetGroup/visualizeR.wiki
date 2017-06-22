@@ -93,7 +93,7 @@ The spreadPlot function is designed to plot three types of visualisations:
     ```r
     spreadPlot(prd, year.target, boxplot=F, add.points=T)
     ```
-    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/spreadplotdots.png)
+    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/spreadplotdot.png)
 
 ### Bubble plot
 The bubble plot is a map that represents the most likely tercile in colours, the probability of that tercile
