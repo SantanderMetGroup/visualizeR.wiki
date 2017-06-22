@@ -54,7 +54,7 @@ tercileBarplot(prd, obs, year.target)
 ## Warning in spatialMean(obs): The results presented are the
 ## spatial mean of the input field
 ```
-![](http://meteo.unican.es/work/visulizer/wiki/figs/tercileBarplot.png)
+![](http://meteo.unican.es/work/visualizeR/wiki/figs/tercileBarplot.png)
 
 Depending on the area, the positive score threshold to be remarked can be different. It is possible to indicate
 a positive score threshold to highlight in a different colour those values of the score above a particular value.
@@ -73,7 +73,7 @@ The spreadPlot function is designed to plot three types of visualisations:
     ```r
     spreadPlot(prd, year.target)
     ```
-    ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotbox.png)
+    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/spreadplotbox.png)
 
     We could also add to the boxplot the values of the ensemble members using crosses or any other symbol
     (pch option). Single symbol represents the mean for each ensemble member for each time period. They are
@@ -81,19 +81,19 @@ The spreadPlot function is designed to plot three types of visualisations:
     ```r
     spreadPlot(prd, year.target, add.points=T, pch=21)
     ```
-    ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotboxdots.png)
+    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/spreadplotboxdots.png)
 
 2. Violin plot: The boxplots can be replaced by violin plots. This option reflects the overall shape of the distribution unveiling multimodalities in the data.
     ```r
     spreadPlot(prd, year.target, violin=T, add.points=T, pch=21)
     ```
-    ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotviolin.png)
+    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/spreadplotviolin.png)
 
 3. Dot plot: In this case, each symbol represents the monthly mean for each ensemble member. 
     ```r
     spreadPlot(prd, year.target, boxplot=F, add.points=T)
     ```
-    ![](http://meteo.unican.es/work/visulizer/wiki/figs/spreadplotdots.png)
+    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/spreadplotdots.png)
 
 ### Bubble plot
 The bubble plot is a map that represents the most likely tercile in colours, the probability of that tercile
@@ -116,30 +116,30 @@ The bubble plot can be invoked with different levels of complexity:
     ```r
     bubblePlot(prd, obs, year.target, size.as.probability=F, score=F)
     ```
-    ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubble.png)
+    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/bubble.png)
 
 2. The probability of the most likely tercile is added as the size of the bubble. 
     ```r
     bubblePlot(prd, obs, year.target, size.as.probability=T, score=F)
     ```
-    ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblesize.png)
+    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/bubblesize.png)
 
 3. The skill of the forecast system for that tercile is added as transparency. 
     ```r
     bubblePlot(prd, obs, year.target, size.as.probability=T, score=T)
     ```
-    ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblesizescore.png)
+    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/bubblesizescore.png)
 4. Pie charts in stead of bubbles can be drawn indicating the predicted likelihood of each tercile.
     ```r
     bubblePlot(prd, obs, year.target, pie=T, score=F)
     ```
-    ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblepie.png)
+    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/bubblepie.png)
 
     We can add to the pie the skill of the forecast system for each tercile as transparency. 
     ```r
     bubblePlot(prd, obs, year.target, pie=T, score=T)
     ```
-    ![](http://meteo.unican.es/work/visulizer/wiki/figs/bubblepiescore.png)
+    ![](http://meteo.unican.es/work/visualizeR/wiki/figs/bubblepiescore.png)
 
 
 
