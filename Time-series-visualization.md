@@ -21,7 +21,7 @@ b <- subsetGrid(EOBS_Iberia_tas, years = 1985:1992)
 temporalPlot("EOBS" = b, "CFS" = a)
 ```
 
-![](http://meteo.unican.es/work/transformeR/wiki/temporalplot1.png)
+![](http://meteo.unican.es/work/visualizeR/wiki/temporalplot1.png)
 
 Note that the multimember spread is indicated with a shadow of the multimember range (max and min). Also note that, since this datasets contain only winter data, there is a blank space in the rest of the stations. 
 
