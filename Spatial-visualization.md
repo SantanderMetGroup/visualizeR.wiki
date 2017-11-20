@@ -4,13 +4,13 @@ be also controlled using `trellis.par.set` from package `lattice`.
 
 Additionally, includes its own parameters:
 
-*`backdrop.theme`: Easy layout of world terrestial limits (coastline or countries).
-*`set.min` and `set.max`: Options to preserve adequate ranges for map representation,
+\item `backdrop.theme`: Easy layout of world terrestial limits (coastline or countries).
+\item `set.min` and `set.max`: Options to preserve adequate ranges for map representation,
 avoiding the influence of extreme values. Note that this is different than setting a range of values with an 
 interval using the `at` argument. 
-*`lonCenter`: Choose the longitude of the map center.
+\item `lonCenter`: Choose the longitude of the map center.
 
-`spatialPlot` is built for climatological grids, i.e. for grids with a single time value. Function `climatology` from package `transformeR` is recommended to compute the desired aggregation function over the time dimension. Next, we compute the climatic mean (default in `climatology`) to each member of a multimember grid (**CFS_Iberia_tas**) to apply `spatialPlot`. As a result a multipanel plot is obtained.
+`spatialPlot` is built for climatological grids, i.e. for grids with a single time value. Function `climatology` from package `transformeR` is recommended to compute the desired aggregation function over the time dimension. Next, we compute the climatic mean (default in `climatology`) to each member of a multimember grid (*CFS_Iberia_tas*) to apply `spatialPlot`. As a result a multipanel plot is obtained.
 
 ```r
 data("CFS_Iberia_tas")
