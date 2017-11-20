@@ -11,4 +11,4 @@ This wiki provides an up-to-date description of the package functionalities, wit
 3. Time series visualization
 4. [Seasonal predictions and verification](https://github.com/SantanderMetGroup/visualizeR/wiki/Verification-plots)
 
-Reference and citation: ****
+Reference and further information: ****
