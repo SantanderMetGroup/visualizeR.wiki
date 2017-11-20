@@ -47,7 +47,7 @@ We can use subsetGrid to obtain and plot a single location (no spatial aggregati
  a1 <- subsetGrid(a, lonLim = 2, latLim = 42)
  b1 <- subsetGrid(b, lonLim = 2, latLim = 42)
 ```
-In this case, we change the default colors of the series with parameter `cols` and also use the option `show.na = TRUE`:
+In this case, we change the default colors of the series with parameter `cols` and also use the `show.na = TRUE` option:
 
 ```r
  temporalPlot("EOBS" = b1, "CFS" = a1, 
