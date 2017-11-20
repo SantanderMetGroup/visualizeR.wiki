@@ -1,4 +1,4 @@
-**visualizeR: An R Package for Visualizing and Communicating Uncertainty in Climate Data **
+**visualizeR: An R Package for Visualizing and Communicating Uncertainty in Climate Data**
 
 **visualizeR** is an R package for climate data visualization, with special focus on ensemble forecasting and uncertainty communication. It includes functions for visualizing climatological, forecast and evaluation products, and combinations of them.  
 
