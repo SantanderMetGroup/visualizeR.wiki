@@ -25,7 +25,7 @@ spatialPlot(clim)
 Using optional arguments:
 
 ```r
-spatialPlot(clim, backdrop.theme = "coastline", center = 180, set.min = 10)
+spatialPlot(clim, backdrop.theme = "coastline", set.min = 5, set.max = 14)
 
 ```
 
