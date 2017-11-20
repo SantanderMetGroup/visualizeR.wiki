@@ -7,8 +7,6 @@ This package is part of the **climate4R bundle**, formed by [loadeR](https://git
 This wiki provides an up-to-date description of the package functionalities, with some worked examples:
 
 1. [Requirements and Installation](https://github.com/SantanderMetGroup/visualizeR/wiki/Requirements-and-Installation)
-2. Climatologies
-3. Time series
-4. Seasonal predictions and verification
- 1. [Verification plots](https://github.com/SantanderMetGroup/visualizeR/wiki/Verification-plots)
- 2. Predictions with masked validation
+2. Spatial visualization
+3. Time series visualization
+4. [Seasonal predictions and verification](https://github.com/SantanderMetGroup/visualizeR/wiki/Verification-plots)
