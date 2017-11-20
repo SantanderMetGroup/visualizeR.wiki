@@ -4,11 +4,11 @@ be also controlled using `trellis.par.set` from package `lattice`.
 
 Additionally, includes its own parameters:
 
-*`aggr.spatial`: Controls the function (and related arguments) to perform spatial aggregation. 
-*`cols`: Controls the colors of the lines in each series.
-*`lwd`: Controls the width of the lines of the series.
-*`lty`: Controls the type of the lines of the series.
-*`show.na`: Paints with gray the background space corresponding to missing values.
+* `aggr.spatial`: Controls the function (and related arguments) to perform spatial aggregation. 
+* `cols`: Controls the colors of the lines in each series.
+* `lwd`: Controls the width of the lines of the series.
+* `lty`: Controls the type of the lines of the series.
+* `show.na`: Paints with gray the background space corresponding to missing values.
 
 Next we compare two time series, the first corresponds to a multimember grid (seasonal forecast, *CFS_Iberia_pr*) and the second to a grid without members (observational data, *EOBS_Iberia_pr*). Before plotting we apply function `subsetGrid` from package `transformeR` to choose the desired time interval.
 ```r
