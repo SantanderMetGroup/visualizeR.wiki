@@ -10,7 +10,7 @@ Additionally, includes its own parameters:
 *`lty`: Controls the type of the lines of the series.
 *`show.na`: Paints with gray the background space corresponding to missing values.
 
-Next we compare two time series, the first corresponds to a multimember grid (seasonal forecast, *CFS_Iberia_pr*) and the second to a grid without members (observational data, *EOBS_Iberia_pr*). Before plotting we apply function `subsetGrid` from package `transformeR` so chose the desired temporal range.
+Next we compare two time series, the first corresponds to a multimember grid (seasonal forecast, *CFS_Iberia_pr*) and the second to a grid without members (observational data, *EOBS_Iberia_pr*). Before plotting we apply function `subsetGrid` from package `transformeR` to choose the desired time interval.
 ```r
 library(transformeR)
 data("CFS_Iberia_tas")
@@ -24,9 +24,9 @@ temporalPlot("EOBS" = b, "CFS" = a)
 
 ![](http://meteo.unican.es/work/visualizeR/wiki/temporalplot1.png)
 
-Note that the multimember spread is indicated with a shadow of the multimember range (max and min). Also note that, since this datasets contain only winter data, there is a blank space in the rest of the stations. 
+Note that in ``CFS'' the multimember spread (range) is indicated with a shadow of the same color. Also note that, since this datasets contain only winter data, there is a blank space for the rest of the stations. 
 
-We can introduce, and thus compare, as many grids (or station data) as we want in a single call. Moreover, different temporal ranges can also be combined. For instance, next we add the time series of VALUE station data (VALUE_Iberia_pr), but considering a narrower temporal range. In this case, we compute the spatial minimum of winter temperature. We also use parameter `xyplot.custom` to add several `xyplot` parameters. 
+We can introduce, and thus compare, as many grids (or station data) as we want in a single call.  In addition, different time intervals can also be combined. For instance, next we add the time series of VALUE station data (VALUE_Iberia_pr), but considering a narrower time interval. In this case, we compute the spatial aggregation using function `min`. We also use parameter `xyplot.custom` to add several `xyplot` parameters. 
 
 
 ```r
