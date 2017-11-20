@@ -19,17 +19,17 @@ clim <- climatology(CFS_Iberia_tas, by.member = TRUE)
 spatialPlot(clim)
 ```
 
-![](http://meteo.unican.es/work/transformeR/wiki/spatialPlot1.png)
+![](http://meteo.unican.es/work/visualizeR/wiki/spatialPlot1.png)
 
 
-Setting optional arguments:
+Using optional arguments:
 
 ```r
 spatialPlot(clim, backdrop.theme = "coastline", center = 180, set.min = 10)
 
 ```
 
-![](http://meteo.unican.es/work/transformeR/wiki/spatialplot2.png)
+![](http://meteo.unican.es/work/visualizeR/wiki/spatialplot2.png)
 
 Further arguments can be passed to 'spplot'...
 
@@ -38,20 +38,27 @@ Further arguments can be passed to 'spplot'...
 spatialPlot(clim,
                 backdrop.theme = "coastline",
                 zcol = 1:4)
+```
+![](http://meteo.unican.es/work/visualizeR/wiki/spatialplot3.png)
 
+```r
 # ... regional focuses (e.g. the Iberian Peninsula).
 spatialPlot(clim,
                 backdrop.theme = "countries",
                 xlim = c(-10,5), ylim = c(35,44),
                 zcol = 1:4,
                 scales = list(draw = TRUE))
+```
+![](http://meteo.unican.es/work/visualizeR/wiki/spatialplot4.png)
 
+```r
 # Changing the default color palette and ranges:
 spatialPlot(clim,
                 backdrop.theme = "coastline",
                 zcol = 1:4,
                 col.regions = cm.colors(27), at = seq(10,37,1))
 ```
+![](http://meteo.unican.es/work/visualizeR/wiki/spatialplot5.png)
 
 
 For ensemble means climatology should be called with 'by.member' set to FALSE:
@@ -68,6 +75,8 @@ spatialPlot(clim,
                 contour = TRUE,
                 main = "tas Predictions July Ensemble Mean")
 ```
+![](http://meteo.unican.es/work/visualizeR/wiki/spatialplot6.png)
+
 
 Multigrids can also be plotted:
 
@@ -88,10 +97,17 @@ spatialPlot(mg,
                 main = "Mean PSL climatology 1991-2010",
                 scales = list(draw = TRUE))
 ```
+![](http://meteo.unican.es/work/visualizeR/wiki/spatialplot7.png)
+
 
 Station data is also allowed:
+
 ```r
 # Station data:
 data("VALUE_Iberia_pr")
-spatialPlot(climatology(VALUE_Iberia_pr), backdrop.theme = "countries")
+spatialPlot(climatology(VALUE_Iberia_pr), 
+             colorkey = TRUE, 
+             backdrop.theme = "countries")
 ```
+
+![](http://meteo.unican.es/work/visualizeR/wiki/spatialplot8.png)
