@@ -4,11 +4,11 @@ be also controlled using `trellis.par.set` from package `lattice`.
 
 Additionally, includes its own parameters:
 
-\item `backdrop.theme`: Easy layout of world terrestial limits (coastline or countries).
-\item `set.min` and `set.max`: Options to preserve adequate ranges for map representation,
+*`backdrop.theme`: Easy layout of world terrestial limits (coastline or countries).
+*`set.min` and `set.max`: Options to preserve adequate ranges for map representation,
 avoiding the influence of extreme values. Note that this is different than setting a range of values with an 
 interval using the `at` argument. 
-\item `lonCenter`: Choose the longitude of the map center.
+*`lonCenter`: Choose the longitude of the map center.
 
 `spatialPlot` is built for climatological grids, i.e. for grids with a single time value. Function `climatology` from package `transformeR` is recommended to compute the desired aggregation function over the time dimension. Next, we compute the climatic mean (default in `climatology`) to each member of a multimember grid (*CFS_Iberia_tas*) to apply `spatialPlot`. As a result a multipanel plot is obtained.
 
@@ -21,13 +21,19 @@ spatialPlot(clim)
 
 ![](http://meteo.unican.es/work/transformeR/wiki/spatialPlot1.png)
 
+
+Setting optional arguments:
+
 ```r
-# Geographical lines can be added using the argument 'backdrop.theme':
-spatialPlot(clim, backdrop.theme = "coastline")
-spatialPlot(clim, backdrop.theme = "coastline", center = 180)
+spatialPlot(clim, backdrop.theme = "coastline", center = 180, set.min = 10)
 
-# Further arguments can be passed to 'spplot'...
+```
 
+![](http://meteo.unican.es/work/transformeR/wiki/spatialplot2.png)
+
+Further arguments can be passed to 'spplot'...
+
+```r
 # ... a subset of members to be displayed, using 'zcol':
 spatialPlot(clim,
                 backdrop.theme = "coastline",
@@ -45,23 +51,33 @@ spatialPlot(clim,
                 backdrop.theme = "coastline",
                 zcol = 1:4,
                 col.regions = cm.colors(27), at = seq(10,37,1))
+```
 
-# For ensemble means climatology should be called with 'by.member' set to FALSE:
+
+For ensemble means climatology should be called with 'by.member' set to FALSE:
+
+```r
 clim <- climatology(CFS_Iberia_tas, by.member = FALSE)
+```
 
-# Adding contours to the plot is direct with argument 'contour':
+Adding contours to the plot is direct with argument 'contour':
+
+```r
 spatialPlot(clim,
                 scales = list(draw = TRUE),
                 contour = TRUE,
                 main = "tas Predictions July Ensemble Mean")
+```
 
+Multigrids can also be plotted:
 
-## Example of multigrid plotting
+```r
 data("NCEP_Iberia_psl")
 ## Winter data are split into monthly climatologies
 monthly.clim.grids <- lapply(getSeason(NCEP_Iberia_psl), function(x) {
       climatology(subsetGrid(NCEP_Iberia_psl, season = x))
 })
+
 ## Skip the temporal checks, as grids correspond to different time slices
 mg <- do.call("makeMultiGrid",
               c(monthly.clim.grids, skip.temporal.check = TRUE))
@@ -71,7 +87,10 @@ spatialPlot(mg,
                 names.attr = c("DEC","JAN","FEB"),
                 main = "Mean PSL climatology 1991-2010",
                 scales = list(draw = TRUE))
+```
 
+Station data is also allowed:
+```r
 # Station data:
 data("VALUE_Iberia_pr")
 spatialPlot(climatology(VALUE_Iberia_pr), backdrop.theme = "countries")
