@@ -25,17 +25,19 @@ temporalPlot("EOBS" = b, "CFS" = a)
 
 Note that the multimember spread is indicated with a shadow of the multimember range (max and min). Also note that, since this datasets contain only winter data, there is a blank space in the rest of the stations. 
 
-We can introduce, and thus compare, as many grids as we want in a single call. For instance, next we add the time series of VALUE station data (VALUE_Iberia_pr). We also use parameter `xyplot.custom` to add several `xyplot` parameters. 
+We can introduce, and thus compare, as many grids (or station data) as we want in a single call. Moreover, different temporal ranges can also be combined. For instance, next we add the time series of VALUE station data (VALUE_Iberia_pr), but considering a narrower temporal range. In this case, we compute the spatial minimum of winter temperature. We also use parameter `xyplot.custom` to add several `xyplot` parameters. 
 
-temporalPlot("EOBS" = b, "CFS" = a,
-              xyplot.custom = list(main = "winter temperature", ylab = "Celsius"))
-# Station and grid data can be combined, also different temporal ranges
+
+```r
 data("VALUE_Iberia_tas")
 v <- subsetGrid(VALUE_Iberia_tas, years = 1988:1990)
-temporalPlot("VALUE" = v, "EOBS" = b, "CFS" = a, lwd = 0.9,
+temporalPlot("EOBS" = b, "CFS" = a, "VALUE" = v, lwd = 0.9,
               aggr.spatial = list(FUN = min, na.rm = TRUE),
               xyplot.custom = list(main = "winter temperature",
                                   ylab = "Celsius", ylim = c(-20, 10)))
+```
+
+![](http://meteo.unican.es/work/visualizeR/wiki/temporalplot2.png)
  # Use subsetGrid to obtain and plot a single location (no spatial aggregation)
  a1 <- subsetGrid(a, lonLim = 2, latLim = 42)
  b1 <- subsetGrid(b, lonLim = 2, latLim = 42)
