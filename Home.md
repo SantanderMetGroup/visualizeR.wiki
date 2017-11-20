@@ -10,3 +10,5 @@ This wiki provides an up-to-date description of the package functionalities, wit
 2. Spatial visualization
 3. Time series visualization
 4. [Seasonal predictions and verification](https://github.com/SantanderMetGroup/visualizeR/wiki/Verification-plots)
+
+Reference and citation: ****
