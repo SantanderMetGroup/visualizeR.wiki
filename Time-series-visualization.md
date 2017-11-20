@@ -38,10 +38,17 @@ temporalPlot("EOBS" = b, "CFS" = a, "VALUE" = v, lwd = 0.9,
 ```
 
 ![](http://meteo.unican.es/work/visualizeR/wiki/temporalplot2.png)
- # Use subsetGrid to obtain and plot a single location (no spatial aggregation)
+
+
+We can use subsetGrid to obtain and plot a single location (no spatial aggregation):
+
+```r
  a1 <- subsetGrid(a, lonLim = 2, latLim = 42)
  b1 <- subsetGrid(b, lonLim = 2, latLim = 42)
+```
+In this case, we change the default colors of the series with parameter `cols`:
 
+```r
  temporalPlot("EOBS" = b1, "CFS" = a1, 
              cols = c("green", "deeppink"), show.na = TRUE,
             xyplot.custom = list(main = "winter temperature", ylab = "Celsius"))
