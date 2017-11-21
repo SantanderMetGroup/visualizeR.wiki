@@ -26,7 +26,7 @@ temporalPlot("EOBS" = b, "CFS" = a)
 
 Note that in ``CFS'' the multimember spread (range) is indicated with a shadow of the same color. Also note that, since this datasets contain only winter data, there is a blank space for the rest of the stations. 
 
-We can introduce, and thus compare, as many grids (or station data) as we want in a single call.  In addition, different time intervals can also be combined. For instance, next we add the time series of VALUE station data (VALUE_Iberia_pr), but considering a narrower time interval. In this case, we compute the spatial aggregation using function `min`. We also use parameter `xyplot.custom` to add several `xyplot` parameters. 
+We can introduce, and thus compare, as many grids (or station data) as we want in a single call.  In addition, different time intervals can also be combined. For instance, next we add the time series of VALUE station data (*VALUE_Iberia_pr*), but considering a narrower time interval. In this case, we compute the spatial aggregation using function `min`. We also use parameter `xyplot.custom` to add several `xyplot` parameters. 
 
 
 ```r
