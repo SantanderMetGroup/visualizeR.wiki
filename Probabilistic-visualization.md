@@ -1,6 +1,6 @@
 ### Tercile based probability map
 
-Function `tercileMap` stratifies probabilities according to terciles, to return a map showing the areas which have an increased probability (exceeding 40%) of being either below the lower tercile or above the upper tercile. In this case, we use a simple example centered in the Iberian peninsula using R data objects provided by package `transformeR`. Here we use 9 members of CFSv2 seasonal predictions, considering the period 1983-2001 as the hindcast and year 2002 as the forecast.
+Function `tercileMap` stratifies probabilities according to terciles, to return a map showing the areas which have an increased probability (exceeding 40%) of being either below the lower tercile or above the upper tercile. In this case, we use a simple example centered in the Iberian peninsula using R data objects provided by package `transformeR`. Here we use 9 members of CFSv2 seasonal predictions for winter temperature, considering the period 1983-2001 as the hindcast and year 2002 as the forecast.
 
 ```r
 library(transformeR)
