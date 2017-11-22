@@ -11,8 +11,8 @@ This wiki provides an up-to-date description of the package functionalities, wit
 1. [Requirements and Installation](https://github.com/SantanderMetGroup/visualizeR/wiki/Requirements-and-Installation)
 2. [Spatial visualization](https://github.com/SantanderMetGroup/visualizeR/wiki/Spatial-visualization)
 3. [Time series visualization](https://github.com/SantanderMetGroup/visualizeR/wiki/Time-series-visualization)
-3. [Probabilistic visualization](https://github.com/SantanderMetGroup/visualizeR/wiki/Probabilistic-visualization)
-4. [Seasonal predictions and verification](https://github.com/SantanderMetGroup/visualizeR/wiki/Verification-plots)
+4. [Probabilistic visualization](https://github.com/SantanderMetGroup/visualizeR/wiki/Probabilistic-visualization)
+5. [Seasonal predictions and verification](https://github.com/SantanderMetGroup/visualizeR/wiki/Verification-plots)
 
 Reference and further information: 
 
