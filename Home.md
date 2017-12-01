@@ -1,4 +1,4 @@
-**visualizeR: An R Package for Visualizing and Communicating Uncertainty in Climate Data**
+**visualizeR: An R Package for Climate Data Visualization and Uncertainty Communication**
 
 _Frías M.D., Iturbide M., Manzanas R., Bedia J., Fernández J., Herrera S., Cofiño A.S., Gutiérrez J.M._ 
 
