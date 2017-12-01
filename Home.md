@@ -16,6 +16,4 @@ This wiki provides an up-to-date description of the package functionalities, wit
 
 Reference and further information: 
 
-## Frías M.D., Iturbide M., Manzanas R., Bedia J., Fernández J., Herrera S., Cofiño A.S., Gutiérrez J.M. (2018)
-## An R package to visualize and communicate uncertainty in seasonal climate prediction
-## Environmental Modelling and Software, 99, 101-110, in press. http://doi.org/10.1016/j.envsoft.2017.09.008
+Frías M.D., Iturbide M., Manzanas R., Bedia J., Fernández J., Herrera S., Cofiño A.S., Gutiérrez J.M. (2018) An R package to visualize and communicate uncertainty in seasonal climate prediction. **Environmental Modelling and Software**, 99, 101-110. http://doi.org/10.1016/j.envsoft.2017.09.008
