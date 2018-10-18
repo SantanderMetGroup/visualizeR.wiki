@@ -111,3 +111,10 @@ spatialPlot(climatology(VALUE_Iberia_pr),
 ```
 
 ![](http://meteo.unican.es/work/visualizeR/wiki/spatialplot8.png)
+
+SpatialPlot uses spplot (package sp), therefore, you could convert your station data into a SpatialPoints* object and use argument sp.layout like this:
+```r
+library(sp)
+sp <- SpatialPoints(getCoordinates(VALUE_Iberia_pr))
+spatialPlot(climatology(EOBS_Iberia_pr), sp.layout = list(sp, first = FALSE, pch = 2, col = "black"))
+```
