@@ -112,7 +112,7 @@ spatialPlot(climatology(VALUE_Iberia_pr),
 
 ![](http://meteo.unican.es/work/visualizeR/wiki/spatialplot8.png)
 
-SpatialPlot uses spplot (package sp), therefore, you could convert your station data into a SpatialPoints* object and use argument sp.layout like this:
+SpatialPlot uses spplot (package sp), therefore, you could convert your station data into a SpatialPoints* object and use argument sp.layout like this in order to obtain gridded and station overlaid graphs:
 ```r
 library(sp)
 sp <- SpatialPoints(getCoordinates(VALUE_Iberia_pr))
